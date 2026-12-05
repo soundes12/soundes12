@@ -20,15 +20,11 @@ Currently developing my skills in programming and AI, with an interest in fields
 
 ---
 
-### ⚙️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-E9A0B5?style=for-the-badge&logo=c&logoColor=17151B" />
-  <img src="https://img.shields.io/badge/VHDL-C99BCB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Linux-E9A0B5?style=for-the-badge&logo=linux&logoColor=17151B" />
-  <img src="https://img.shields.io/badge/Git-C99BCB?style=for-the-badge&logo=git&logoColor=17151B" />
-  <img src="https://img.shields.io/badge/GitHub-E9A0B5?style=for-the-badge&logo=github&logoColor=17151B" />
-  <img src="https://img.shields.io/badge/Quartus-C99BCB?style=for-the-badge" />
+<h2>🛠️ Tech Stack & Tools</h2>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,linux,ubuntu" />
 </p>
 
 ---
