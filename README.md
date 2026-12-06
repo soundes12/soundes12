@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./banner.webp" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&color=F08EAC&center=true&vCenter=true&width=850&lines=Soundous+Hammouche+%E2%99%A1;Electrical+%26+Electronic+Engineering+Student;Learning.+Building.+Exploring." />
 </p>
 
